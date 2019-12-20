@@ -40,6 +40,17 @@
 # More About Files
 [link](https://ryanstutorials.net/linuxtutorial/aboutfiles.php)
 
+With linux:
+- everything is a file, including directories, your keyboard, the monitor, etc.
+- *linux is an extensionless system*: the system ignores the file extension and looks inside the file to see what type of file it is
+  - the file [path] command will tell you file type
+- case sensitive
+- spaces file names are fine, but you need wrap the filename in quotes or use an escape character before the space
+- hidden files begin with a .
+  - ls -a to list all files
+
+
+
 
 
 
