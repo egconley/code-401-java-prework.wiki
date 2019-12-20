@@ -37,8 +37,8 @@
 
 .. = shortcut for parent directory
 
-
-
+# More About Files
+[link](https://ryanstutorials.net/linuxtutorial/aboutfiles.php)
 
 
 
