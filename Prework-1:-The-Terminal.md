@@ -5,3 +5,23 @@
 
 > Within a terminal you have what is known as a **shell**. This is a part of the operating system that defines how the terminal will behave and looks after running (or executing) commands for you. There are various shells available but the most common one is called **bash** which stands for *Bourne again shell*.
 
+# Basic Navigation
+[link](https://ryanstutorials.net/linuxtutorial/navigation.php)
+
+- pwd
+- ls
+  - ls -l
+    - returns file info, including 
+      - file type (normal = -, directory = d)
+      - permissions
+      - number of blocks
+      - owner of the file in the directory
+      - group the file/directory belongs to
+      - file size
+      - modification time
+      - actual name of the file/directory
+
+
+
+
+
