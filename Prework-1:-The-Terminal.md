@@ -30,6 +30,13 @@
 
 **relative paths** - in relation to the current location in the system, do *not* begin with /
 
+~ = shortcut for home directory
+
+. = shortcut for current directory
+
+.. = shortcut for parent directory
+
+
 
 
 
