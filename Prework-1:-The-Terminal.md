@@ -21,6 +21,7 @@
       - modification time
       - actual name of the file/directory
   - ls /etc **(I don't understand the explanation for this one)**
+- cd
 
 ## Paths
 
