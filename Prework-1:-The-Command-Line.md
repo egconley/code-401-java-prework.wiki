@@ -1,0 +1,7 @@
+# The Command Line
+[link](https://ryanstutorials.net/linuxtutorial/commandline.php)
+
+**command line/terminal** - text based interface to the system
+
+> Within a terminal you have what is known as a **shell**. This is a part of the operating system that defines how the terminal will behave and looks after running (or executing) commands for you. There are various shells available but the most common one is called **bash** which stands for *Bourne again shell*.
+
