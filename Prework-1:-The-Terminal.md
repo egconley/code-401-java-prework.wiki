@@ -58,6 +58,9 @@ To invoke the manual pages: `man <command to look up>`
 
 Keyword search: `man -k <search term>`
 
-Search within a manual page: `/<search term>`
+Search within a manual page: `/<search term>`, hit `enter`, cycle through with `n`
+
+# File Manipulation
+[link](https://ryanstutorials.net/linuxtutorial/filemanipulation.php)
 
 
