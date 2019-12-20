@@ -84,3 +84,5 @@ Rename a file/directory: `mv [options] <source> <destination>`
 Remove a file/directory: `rm [options] <file>`
 -`[-r]`
 
+# Cheatsheet
+[link](https://ryanstutorials.net/linuxtutorial/cheatsheet.php)
