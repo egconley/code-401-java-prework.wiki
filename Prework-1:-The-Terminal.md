@@ -22,6 +22,15 @@
       - actual name of the file/directory
   - ls /etc **(I don't understand the explanation for this one)**
 
+## Paths
+
+**root directory** - denoted by a single /
+
+**absolute paths** - in relation to the root directory, being with /
+
+**relative paths** - in relation to the current location in the system, do *not* begin with /
+
+
 
 
 
