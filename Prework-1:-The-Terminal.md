@@ -56,6 +56,8 @@ With linux:
 
 To invoke the manual pages: `man <command to look up>`
 
+Keyword search: `man -k <search term>`
 
+Search within a manual page: `/<search term>`
 
 
