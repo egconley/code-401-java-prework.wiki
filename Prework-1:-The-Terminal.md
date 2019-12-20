@@ -63,4 +63,24 @@ Search within a manual page: `/<search term>`, hit `enter`, cycle through with `
 # File Manipulation
 [link](https://ryanstutorials.net/linuxtutorial/filemanipulation.php)
 
+Make a directory: `mkdir [options] <Directory>`
+- `[-p]`: make parent directories as needed
+- `[-v]`: provide details about what happened
+
+Remove a directory: `rmdir [options] <Directory>`
+- `[-p]`
+- `[-v]`
+
+Create a blank file: `touch [options] <filename>`
+
+Copy a file/directory: `cp [options] <source> <destination>`
+-`[-r]`: recursive
+
+Move a file/directory: `mv [options] <source> <destination>`
+
+Rename a file/directory: `mv [options] <source> <destination>`
+- source and destination should match, except that the endpoint for destination will be the new file name
+
+Remove a file/directory: `rm [options] <file>`
+-`[-r]`
 
