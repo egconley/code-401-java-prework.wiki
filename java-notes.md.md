@@ -48,3 +48,19 @@ or
 
 `int myNumber = 5;`
 
+If you want to use **float**, you will have to cast:
+
+`float f = (float) 4.5;` 
+
+or
+
+`float f = 4.5f;`
+
+> **String** is not a primitive. It's a real type, but Java has special treatment for String.
+
+    // Create a string with a constructor
+    String s1 = new String("Who let the dogs out?"); // String object stored in heap memory
+    // Just using "" creates a string, so no need to write it the previous way.
+    String s2 = "Who who who who!";                   // String literal stored in String pool
+    // Java defined the operator + on strings to concatenate:
+    String s3 = s1 + s2;
