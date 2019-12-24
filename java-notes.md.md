@@ -79,3 +79,13 @@ or
     } else {
         result = 8;
     }
+
+> The operator == works a bit different on objects than on primitives. When we are using objects and want to check if they are equal, the operator == will say if they are the same, if you want to check if they are logically equal, you should use the equals method on the object. For example:
+
+    String a = new String("Wow");
+    String b = new String("Wow");
+    String sameA = a;
+
+    boolean r1 = a == b;      // This is false, since a and b are not the same object
+    boolean r2 = a.equals(b); // This is true, since a and b are logically equals
+    boolean r3 = a == sameA;  // This is true, since a and sameA are really the same object
