@@ -1,5 +1,7 @@
 [learnjavaonline.org](https://www.learnjavaonline.org/en/Welcome)
 
+# Hello, World!
+
 > Java is an object oriented language (OOP). 
 Java objects are part of so-called "Java classes".
 
@@ -22,3 +24,27 @@ otherwise we'll get an error when compiling.
  - `System` - a pre-defined class that Java provides us and it holds some useful methods and variables
  - `out` - static variable within System that represents the output of your program (stdout)
  - `println` - method of out that can be used to print a line
+
+# Variables and Types
+
+> Although Java is object oriented, not all types are objects. It is built on top of basic variable types called primitives.
+
+List of primitives in Java
+- **byte** (number, 1 byte)
+- **short** (number, 2 bytes)
+- **int** (number, 4 bytes)
+- **long** (number, 8 bytes)
+- **float** (float number, 4 bytes)
+- **double** (float number, 8 bytes)
+- **char** (a character, 2 bytes)
+- **boolean** (true or false, 1 byte)
+
+> Java is a strong typed language, which means variables need to be defined before we use them.
+
+    int myNumber;
+    myNumber = 5;
+
+or
+
+`int myNumber = 5;`
+
