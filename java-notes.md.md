@@ -64,3 +64,4 @@ or
     String s2 = "Who who who who!";                   // String literal stored in String pool
     // Java defined the operator + on strings to concatenate:
     String s3 = s1 + s2;
+
