@@ -110,3 +110,6 @@ To print an array:
 
 >There are two kind of loops in Java, for and while.
 
+`for (int i = 0; i < 3; i++) {}`
+
+`while (condition) {}`
