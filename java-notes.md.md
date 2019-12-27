@@ -89,3 +89,24 @@ or
     boolean r1 = a == b;      // This is false, since a and b are not the same object
     boolean r2 = a.equals(b); // This is true, since a and b are logically equals
     boolean r3 = a == sameA;  // This is true, since a and sameA are really the same object
+
+# Arrays
+
+> Arrays in Java are also objects. They need to be declared and then created. In order to declare a variable that will hold an array of integers, we use the following syntax:
+
+`int[] arr;`
+
+> Notice there is no size, since we didn't create the array yet.
+
+`arr = new int[10];`
+
+To print an array:
+
+    for (int i=0; i < arr.length; i++) {
+        System.out.println(arr[i]);
+    }
+
+# Loops
+
+>There are two kind of loops in Java, for and while.
+
