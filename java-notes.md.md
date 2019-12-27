@@ -110,6 +110,38 @@ To print an array:
 
 >There are two kind of loops in Java, for and while.
 
+## For
+
 `for (int i = 0; i < 3; i++) {}`
 
+## While
+
 `while (condition) {}`
+
+> If we want the loop to always run at least one, we can use do-while
+
+    do {
+    
+    } while(condition);
+
+## Foreach
+
+    int[] arr = {2, 0, 1, 3};
+    for (int el : arr) {
+        System.out.println(el);
+    }
+
+is equivalent to 
+
+    int[] arr = {1, 9, 9, 5};
+    for (int i = 0; i < arr.length; i++) {
+        int el = arr[i];
+        System.out.println(el);
+    }
+
+## break and continue
+
+**break** - causes the loop to stop and go immediately to the next statement after the loop
+
+**continue** - stops the current iteration and starts the next iteration
+
