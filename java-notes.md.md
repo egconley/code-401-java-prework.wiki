@@ -161,3 +161,13 @@ Example method/function
 
 ## Arguments
 
+...
+
+## Non static methods
+
+> Non static methods in Java are used more than static methods. Those methods can only be run on objects and not on the whole class.
+> Non static methods can access and alter the field of the object.
+> **Static methods belong to a class while non-static methods belong to objects**
+
+# Objects
+
