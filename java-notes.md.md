@@ -171,3 +171,18 @@ Example method/function
 
 # Objects
 
+> Everything in Java is within classes and objects. Java objects hold a state. States are variables which are saved together within an object. We call them fields or member variables.
+
+**All classes that don't explicitly define a constructor has a default constructor that does nothing.**
+
+To define your own constructor:
+
+    class Point {
+        int x;
+        int y;
+    
+        Point(int x, int y) {
+            this.x = x;
+            this.y = y;
+        }
+    }
