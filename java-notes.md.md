@@ -217,3 +217,6 @@ To define more than one constructor:
             return new Point((x + other.x) / 2, (y + other.y) / 2);
         }
     }
+
+## Public and Private
+> When using the keyword **private** before a variable or a method, it means only the class itself can access the variable or method, when we're using **public** it means everybody can access it. 
