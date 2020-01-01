@@ -203,3 +203,17 @@ To define more than one constructor:
     }
 
 > Notice the usage of the **this** keyword here. We can use it within a constructor to call a different constructor (in order to avoid code duplication). It can only be the first line within the constructor.
+
+## Methods
+    class Point {
+        ... // Our code previously
+        void printPoint() {
+            System.out.println("(" + x + "," + y + ")");
+        }
+    
+        Point center(Point other) {
+            // Returns the center between this point the other point
+            // Notice we are using integer, we wan't get an accurate value
+            return new Point((x + other.x) / 2, (y + other.y) / 2);
+        }
+    }
