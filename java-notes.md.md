@@ -201,3 +201,5 @@ To define more than one constructor:
             this.y = y;
         }
     }
+
+> Notice the usage of the **this** keyword here. We can use it within a constructor to call a different constructor (in order to avoid code duplication). It can only be the first line within the constructor.
