@@ -186,3 +186,18 @@ To define your own constructor:
             this.y = y;
         }
     }
+
+To define more than one constructor:
+    class Point {
+        int x;
+        int y;
+    
+        Point() {
+            this(0, 0);
+        }
+    
+        Point(int x, int y) {
+            this.x = x;
+            this.y = y;
+        }
+    }
