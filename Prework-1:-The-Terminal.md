@@ -86,3 +86,17 @@ Remove a file/directory: `rm [options] <file>`
 
 # Cheatsheet
 [link](https://ryanstutorials.net/linuxtutorial/cheatsheet.php)
+
+## Wildcards
+
+- `*` - Zero or more characters (eg. b*).
+- `?` - Single character (eg. file.???).
+- `[ ]` - Range (eg. b[aio]t).
+
+## Filters
+
+- `head` - Show the first n lines.
+- `tail` - Show the last n lines.
+- `sort` - Sort lines in a given way.
+- `wc` - How many words, characters and lines.
+- `grep` - Search for a given pattern.
