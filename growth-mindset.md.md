@@ -39,6 +39,23 @@ When you step out of your comfort zone to learn something hard and stick with it
 
 We don't really know how to build grit yet, but growth mindset might be an important factor.
 
+# A kinder, gentler philosophy of success (Alain de Botton) [link](https://www.ted.com/talks/alain_de_botton_a_kinder_gentler_philosophy_of_success/up-next)
+
+> It's perhaps easier than ever before to make a good living, and yet it's harder than ever before to stay clear of career anxiety.
+
+### Reasons
+1. We're surrounded by snobs, and job **snobbery** is everywhere.
+> a snob: anybody who takes a small part of you and uses that to come to a complete vision of who you are
+2. We have hopeful, but **unrealistic expectations** about what we will achieve with our careers
+3. We're told that anyone with a bright idea and a garage can become Bill Gates, but that's not true.  And, there's a big correlation between a society that tells people that they can do anything and a society with low self-esteem.
+4. Meritocracy - comes with a cruel implication - that those who are at the bottom of society deserve to be there and couldn't rise in the social hierarchy if they tried (they're losers).
+
+### Relief
+- Meritocracy is an impossible dream for a society, so hold your horses when you're about to judge someone.
+- Define failure in terms of tragedy because it encourages sympathy instead of judgement.
+- Try not to get swept up in worshipping other humans.
+- Accept that there will be always be some aspect of your life where you're not going to be successful.
+- **Focus in on your own ideas of success.**
 
 
 
