@@ -57,6 +57,13 @@ We don't really know how to build grit yet, but growth mindset might be an impor
 - Accept that there will be always be some aspect of your life where you're not going to be successful.
 - **Focus in on your own ideas of success.**
 
+# Self-care with Drs. Sarah: Imposter Syndrome Part I [link](https://soundcloud.com/drssarahcare/self-care-with-drs-sarah-impostor-syndrome-part-i)
+
+**imposter syndrome** - despite all evidence to the contrary, you feel like a fraud that could get found out at any moment.
+
+### Strategies for Relief
+- Combat imposter syndrome by saying your imposter thoughts out loud so that you and your support system can see clearly that your negative inner narrative is ridiculous.
+- Try to strike a balance between a level of health self-doubt and confidence about your achievements, worth, and promise.
 
 
 
