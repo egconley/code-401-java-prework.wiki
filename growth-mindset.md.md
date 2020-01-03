@@ -28,6 +28,18 @@ When you step out of your comfort zone to learn something hard and stick with it
 - **celebrate process** (use of effort, strategy, and progress), not intelligence or talent
 - ***yet*** and ***not yet*** as mantras
 
+## Grit (Angela Lee Duckworth) [link](https://www.ted.com/talks/angela_lee_duckworth_grit_the_power_of_passion_and_perseverance/up-next?language=en)
+
+> Train for the marathon, not the sprint.
+
+### Grit is...
+- passion and perseverance for very long term goals.
+- having stamina
+- sticking with your future
+
+We don't really know how to build grit yet, but growth mindset might be an important factor.
+
+
 
 
 
