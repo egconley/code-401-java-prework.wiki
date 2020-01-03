@@ -65,6 +65,8 @@ We don't really know how to build grit yet, but growth mindset might be an impor
 - Combat imposter syndrome by saying your imposter thoughts out loud so that you and your support system can see clearly that your negative inner narrative is ridiculous.
 - Try to strike a balance between a level of health self-doubt and confidence about your achievements, worth, and promise.
 
+# Self-care with Drs. Sarah: Imposter Syndrome Part II [link](https://soundcloud.com/drssarahcare/self-care-with-drs-sarah-the-impostor-syndrome-part-ii)
+
 
 
 
