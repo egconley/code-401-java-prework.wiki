@@ -9,4 +9,27 @@
 5. Seek feedback
 6. Take time to recover - intense practice is only sustainable in short bursts, and taking time to recover (napping or some other leisure activity), is super important.
 
+## Developing a Growth Mindset (Carol Dweck) [link](https://www.youtube.com/watch?v=hiiEeMN7vbQ)
+
+> Basic human abilities can be grown.
+
+> "the power of the word **yet**" vs. "the tyranny of now"
+
+### The brain in the context of growth mindset
+
+What happens in the brain when someone with a growth mindset encounters error:
+1. process error deeply
+2. learning from it
+3. correcting it
+
+When you step out of your comfort zone to learn something hard and stick with it, the neurons in your brain build new, stronger pathways.
+
+### Habits to adopt
+- **celebrate process** (use of effort, strategy, and progress), not intelligence or talent
+- ***yet*** and ***not yet*** as mantras
+
+
+
+
+
 
