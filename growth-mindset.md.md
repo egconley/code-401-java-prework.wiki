@@ -61,13 +61,16 @@ We don't really know how to build grit yet, but growth mindset might be an impor
 
 **imposter syndrome** - despite all evidence to the contrary, you feel like a fraud that could get found out at any moment.
 
-### Strategies for Relief
+### Self-Care Strategies
 - Combat imposter syndrome by saying your imposter thoughts out loud so that you and your support system can see clearly that your negative inner narrative is ridiculous.
 - Try to strike a balance between a level of health self-doubt and confidence about your achievements, worth, and promise.
 
 # Self-care with Drs. Sarah: Imposter Syndrome Part II [link](https://soundcloud.com/drssarahcare/self-care-with-drs-sarah-the-impostor-syndrome-part-ii)
 
-
+### Self-Care Strategies (continued)
+- Recognize your patterns, so that you can meet that situation head-on instead of tumbling in the waves.
+- Breath mindfully through your traumatic imposter memories.
+- Value affirmation writing / free writing / general association writing.
 
 
 
